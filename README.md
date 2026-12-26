@@ -16,6 +16,8 @@ Mettre à jour :
 brew upgrade --cask veltipa
 ```
 
+Le cask suit automatiquement les nouvelles versions de Veltipa, avec une vérification chaque jour. GitHub suspend cette vérification après 60 jours sans activité dans ce dépôt : pour la relancer, ouvrez [Update Veltipa](https://github.com/aloulouamine/homebrew-tap/actions/workflows/update-veltipa.yml), cliquez sur **Enable workflow** si le bouton apparaît, puis sur **Run workflow**.
+
 Désinstaller, en gardant l'historique :
 
 ```bash

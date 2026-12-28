@@ -1,6 +1,6 @@
 cask "veltipa" do
-  version "0.6.0"
-  sha256 "21a6937bec5da8b5e0e5d4598f7aac813f6ebb4cfb0a32618f45f43cc394e203"
+  version "0.7.0"
+  sha256 "5a939b97d72f825a4a7d7232d7ab6d14d93f83d4651bbed2012a3f58a92fc49b"
 
   url "https://github.com/aloulouamine/veltipa/releases/download/v#{version}/Veltipa-#{version}.dmg"
   name "Veltipa"
